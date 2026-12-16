@@ -320,6 +320,12 @@ footer{background:#0f1013;padding:56px 0 30px;border-top:4px solid var(--red)}
 @media (max-width:760px){.hero-copy .ctas{justify-content:center}.hero-copy .ctas .btn{text-align:center}.chips{justify-content:center}}
 .story-lead-photo{margin:8px 0 30px;max-width:460px}
 @media (max-width:760px){.story-lead-photo{margin-left:auto;margin-right:auto}}
+.chips-tree{flex-direction:column;align-items:center;gap:8px;margin:22px 0 10px}
+.tree-row{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.chips-tree .chip{white-space:nowrap}
+.tree-star{width:30px;height:30px;background:var(--gold);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);margin-bottom:-2px}
+.tree-trunk{width:34px;height:22px;background:var(--brown);border:2px solid var(--char);border-radius:3px;margin-top:-2px}
+@media (max-width:760px){.chips-tree .chip{font-size:.78rem;padding:6px 11px}}
 </style>
 </head>
 <body>
@@ -431,8 +437,13 @@ footer{background:#0f1013;padding:56px 0 30px;border-top:4px solid var(--red)}
       <div class="eyebrow">Private events</div>
       <h2>Have Yourself a Legendary Little Party.</h2>
       <p class="lead">Rent the whole place for a night of twinkle lights, cold beer and a karaoke stage that's all yours.</p>
-      <div class="chips">
-        <span class="chip">Birthdays</span><span class="chip">Private karaoke</span><span class="chip">Milestones</span><span class="chip">Corporate &amp; holiday parties</span><span class="chip">Music videos</span><span class="chip">Film &amp; photo shoots</span><span class="chip">Interviews</span>
+      <div class="chips chips-tree">
+        <span class="tree-star" aria-hidden="true"></span>
+        <div class="tree-row"><span class="chip">Birthdays</span></div>
+        <div class="tree-row"><span class="chip">Interviews</span><span class="chip">Milestones</span></div>
+        <div class="tree-row"><span class="chip">Private karaoke</span><span class="chip">Film &amp; photo shoots</span></div>
+        <div class="tree-row"><span class="chip">Music videos</span><span class="chip">Corporate &amp; holiday parties</span></div>
+        <span class="tree-trunk" aria-hidden="true"></span>
       </div>
       <div class="daybadge">Closed to the public Mondays &amp; Tuesdays for private parties and music video shoots</div>
       <p style="margin-top:14px;font-weight:600">To book, call Angelina at <a href="tel:+16155067726">(615) 506-7726</a> or send a request below.</p>
